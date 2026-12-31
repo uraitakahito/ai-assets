@@ -2,6 +2,8 @@
 
 流し方:
   roster heavy run -- /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --python-exit-code 1 -t 4 --python src/export_glb.py
+
+書いた src/suzanne-<段>.blend には、流した人の folder の path が入る。commit する前に、段ごとに src/resave.py を通して保存し直す（使い方は src/resave.py の頭）。
 """
 import json
 import os
