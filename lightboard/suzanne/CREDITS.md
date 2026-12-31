@@ -8,7 +8,7 @@ lightboard で出す Suzanne（猿の頭）のモデルです。CEO の作品で
 |---|---|
 | `suzanne-shape.glb` | 形だけ（材質なし） |
 | `suzanne-material.glb` | 形と材質（基の色の絵 `SuzanneBaseColor` を .glb の中に埋め込み） |
-| `suzanne-animated.glb` | 形と材質と動き（骨・重み・4 秒の輪の動き `SuzanneLoop`） |
+| `suzanne-animated.glb` | 形と材質と動き（骨・重み・4 秒の輪の動き `SuzanneLoop`。24 fps の frame 1〜97（1/24〜97/24 秒）で、両端の差が 4 秒） |
 | `src/suzanne.py` | 3 つの段（shape・material・animated）を組む script |
 | `src/export_glb.py` | `.glb` と `.blend` を書き出す script（`.blend` はこの repo に置いていない。script を流すと作り直せる） |
 | `src/render_preview.py` | 確かめの写しを描く script（床・光・空・カメラは写しだけの物で、.glb には入らない） |
