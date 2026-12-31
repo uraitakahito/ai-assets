@@ -1,0 +1,30 @@
+# ai-assets
+
+AI のスペースの課題で使うアセット（3D のモデル・テクスチャ・画像など）を置く repo です。今は lightboard で出すモデルが主です。
+
+## folder の決まり
+
+アセットは、使う repo ごとの folder に置きます。
+
+| folder | 使う repo | 置く物 |
+|---|---|---|
+| `lightboard/` | lightboard | 画面に出す 3D のモデル（`.glb` など）と、その元の file |
+
+- 使う repo は、この repo を submodule にせず、手元の clone の file を path で読みます（lightboard は `LIGHTBOARD_MODEL_FILE` に `.glb` の path を書く。lightboard の repo にも image にも入れない）。
+- 新しい repo のアセットを置く時は、その repo の名で folder を足し、この表に 1 行足します。
+- folder の中は、アセットごとの名で分けてよいです（例: `lightboard/suzanne/suzanne.glb`）。
+- 中身がまだ無い folder には `.gitkeep` を置きます。
+
+## 置いてよい物
+
+- CEO が自分で作った物か、CC0 で出ている物だけを置きます。
+- CC0 の物を置く時は、出どころ（URL）を、その folder の `SOURCES.md` などに書きます。
+- 秘密（鍵・token など）や、license の分からない物は置きません。
+
+## license
+
+この repo の中身はみな [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) です。全文は [`LICENSE`](LICENSE)（出どころ: <https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt>）。
+
+## Git LFS
+
+モデル・画像の file（`.glb`・`.gltf`・`.bin`・`.png`・`.jpg`・`.ktx2`・`.hdr`・`.exr`・`.blend`）は Git LFS で持ちます（[`.gitattributes`](.gitattributes)）。clone の前に一度 `git lfs install` を打ってください（Git LFS は <https://git-lfs.com/> から入れます）。
