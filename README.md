@@ -8,10 +8,10 @@ AI のスペースの課題で使うアセット（3D のモデル・テクス�
 
 | folder | 使う repo | 置く物 |
 |---|---|---|
-| `lightboard/` | lightboard | 画面に出す 3D のモデル（`.glb` など）と、その元の file |
+| `lightboard/` | lightboard | 画面に出す 3D のモデル（`.glb` など）と、その元の file。`lightboard/skins/` に、スキン（図の見た目をまとめて替える 1 組）の見本 |
 | `marks/` | まだ無い | 印（ロゴ）の 3D のモデルと、その元の file。使う repo が決まっていない物 |
 
-- 使う repo は、この repo を submodule にせず、手元の clone の file を path で読みます（lightboard は `LIGHTBOARD_MODEL_FILE` に `.glb` の path を書く。lightboard の repo にも image にも入れない）。
+- 使う repo は、この repo を submodule にせず、手元の clone の file を path で読みます（lightboard は `LIGHTBOARD_SIGN_MODEL_FILE` に `.glb` の path を、`LIGHTBOARD_SKINS_DIR` にスキンの folder の path を書く。lightboard の repo にも image にも入れない）。
 - 新しい repo のアセットを置く時は、その repo の名で folder を足し、この表に 1 行足します。
 - 使う repo がまだ決まっていない物は、種類の名の folder に置き、表の「使う repo」を「まだ無い」と書きます。使う repo が決まったら、その repo の folder へ移します。
 - folder の中は、アセットごとの名で分けてよいです（例: `lightboard/suzanne/suzanne.glb`）。

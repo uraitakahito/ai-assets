@@ -1,0 +1,15 @@
+{
+  "name": { "ja": "落ち着いた色", "en": "Calm" },
+  "colors": {
+    "human": "#d9a27a",
+    "director": "#c9a86a",
+    "tpm": "#c9c2a0",
+    "software-engineer": "#9fb8cf",
+    "staff-engineer": "#a99bd0",
+    "tech-lead": "#cf9bb4",
+    "devops-engineer": "#8fbfae",
+    "sustaining-engineer": "#b8ad98",
+    "auditor": "#b5c49a",
+    "unknown": "#a3a9b3"
+  }
+}
