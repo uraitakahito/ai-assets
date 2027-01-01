@@ -25,6 +25,8 @@ Blender --background --factory-startup --python-exit-code 1 --python src/build_w
 Blender --background --factory-startup --python-exit-code 1 --python src/render_preview.py -- sit
 ```
 
+- どちらも `-- sit` を必ず付けます。落とすと 3 案の全てを作り（この folder に入れていない peek・nap の `.blend`・`.glb` と並べた png を書く）、描きは peek・nap の `.blend` が無いので落ちます。
+
 - `preview/` の png は、写しから描きの記録の字（`tEXt` の欄。描いた `.blend` の置き場の path などが入る）を除いてあります（絵は同じ）。`src/render_preview.py` は今も、描く時にこの欄を書きます。作り直した png を置く前に、同じように除いてください。
 
 ## 素材の出どころ
