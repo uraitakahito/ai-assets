@@ -9,6 +9,7 @@ AI のスペースの課題で使うアセット（3D のモデル・テクス�
 | folder | 使う repo | 置く物 |
 |---|---|---|
 | `lightboard/` | lightboard | 画面に出す 3D のモデル（`.glb` など）と、その元の file |
+| `marks/` | まだ無い | 印（ロゴ）の 3D のモデルと、その元の file。使う repo が決まっていない物 |
 
 - 使う repo は、この repo を submodule にせず、手元の clone の file を path で読みます（lightboard は `LIGHTBOARD_MODEL_FILE` に `.glb` の path を書く。lightboard の repo にも image にも入れない）。
 - 新しい repo のアセットを置く時は、その repo の名で folder を足し、この表に 1 行足します。
@@ -24,6 +25,8 @@ AI のスペースの課題で使うアセット（3D のモデル・テクス�
 ## license
 
 この repo の中身はみな [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) です。全文は [`LICENSE`](LICENSE)（出どころ: <https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt>）。
+
+- `marks/wanekko/` は CC0 の外です（自作・私的な使い）。[`marks/wanekko/CREDITS.md`](marks/wanekko/CREDITS.md)。
 
 ## Git LFS
 
